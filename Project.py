@@ -56,7 +56,7 @@ def play_game():
         best_strek=0
         for i in range(1,num_question+1):
             question_text,correct_answer=generate_question(level)
-            user_answer=get_valid_int(f"question{i}",{num_question},{question_text})
+            user_answer=get_valid_int(f"Question {i}: {question_text} = ")
 
             if user_answer == correct_answer:
                 Score+=1
@@ -68,7 +68,7 @@ def play_game():
                 Streak=0
                 print(f"Incoreect_answer! The answer coreect is {correct_answer}")
         print("GAME OVER!")
-        print(f"Final Score:{Score} From{num_question}")
+        print(f"Final Score:{Score} Out of {num_question}")
         print(f"Best_Streak:{best_strek}")
         percentage=(Score/num_question)*100
         if percentage>=80:
