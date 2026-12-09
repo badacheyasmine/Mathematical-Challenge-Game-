@@ -40,17 +40,17 @@ def play_game():
     print("** Mathematical Challenge Game **")
 
     while True:
-        print("Choise The Level ! \n")
+        print("Choose The Level ! \n")
         print("1_Esay (1 To 10)")
         print("2_Medium (Up to 50)")
         print("3_Hard (Up to 100)")
 
         level=input("Enter level(1,2 or 3) :\n").strip()
         while level not in ["1","2","3"]:
-            print("INVALIBLE!")
+            print("INVALID CHOICE!")
             level=input("Enter level (1,2 or 3) :\n").strip()
 
-        num_question=get_valid_int("How Many Quetion? \n",1,20)
+        num_question=get_valid_int("How Many questions? \n",1,20)
         Score=0
         Streak =0
         best_strek=0
@@ -66,7 +66,7 @@ def play_game():
                     print(f"Correct_answer! Your Score is {Score}")
             else:
                 Streak=0
-                print(f"Incoreect_answer! The answer coreect is {correct_answer}")
+                print(f"Incorrect_answer! The answer correct is {correct_answer}")
         print("GAME OVER!")
         print(f"Final Score:{Score} Out of {num_question}")
         print(f"Best_Streak:{best_strek}")
